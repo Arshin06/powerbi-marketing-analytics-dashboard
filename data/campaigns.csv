@@ -1,0 +1,13 @@
+CampaignKey,Campaign,Platform,Audience,Objective
+C01,Search Acquire,Google Search,Prospecting,New customer acquisition
+C02,Search Retarget,Google Search,Retargeting,Conversion
+C03,Search Repeat,Google Search,Existing customers,Repeat purchase
+C04,Meta Acquire,Meta Ads,Prospecting,New customer acquisition
+C05,Meta Retarget,Meta Ads,Retargeting,Conversion
+C06,Meta Repeat,Meta Ads,Existing customers,Repeat purchase
+C07,YouTube Acquire,YouTube Ads,Prospecting,New customer acquisition
+C08,YouTube Retarget,YouTube Ads,Retargeting,Conversion
+C09,YouTube Repeat,YouTube Ads,Existing customers,Repeat purchase
+C10,Microsoft Acquire,Microsoft Ads,Prospecting,New customer acquisition
+C11,Microsoft Retarget,Microsoft Ads,Retargeting,Conversion
+C12,Microsoft Repeat,Microsoft Ads,Existing customers,Repeat purchase

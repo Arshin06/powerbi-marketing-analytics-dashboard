@@ -1,0 +1,13 @@
+{
+  "tables": 4,
+  "relationships": 3,
+  "measures": 18,
+  "pages": 2,
+  "visuals": 32,
+  "project_paths": "PASS",
+  "visual_field_refs_and_bounds": "PASS",
+  "embedded_csv_exact_match": "PASS",
+  "schema_validation": "40/40 files pass",
+  "Power_BI_Desktop_runtime_test": "NOT RUN (Desktop unavailable)",
+  "schema_errors": []
+}

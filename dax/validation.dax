@@ -1,0 +1,17 @@
+// Use DAX Query View after Desktop refresh. Compare with reports/platform.csv.
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Campaigns'[Platform],
+    "Spend", [Marketing Spend],
+    "Impressions", [Total Impressions],
+    "Reach", [Reported Reach],
+    "Clicks", [Total Clicks],
+    "Conversions", [Total Conversions],
+    "New Customers", [New Customers],
+    "CTR", [CTR],
+    "Conversion Rate", [Conversion Rate],
+    "CAC", [CAC],
+    "ROAS", [ROAS],
+    "ROI", [Marketing ROI]
+)
+ORDER BY 'Campaigns'[Platform]

@@ -1,0 +1,15 @@
+{
+  "seed": 2606,
+  "raw_rows": 8707,
+  "clean_rows": 8688,
+  "duplicates": 19,
+  "dirty_key_rows_original": 27,
+  "campaigns": 12,
+  "platforms": 4,
+  "regions": 4,
+  "date_range": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "days": 181
+}
